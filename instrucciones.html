@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instrucciones - Julio Buitrago Sitio Web</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #0D0D0D 0%, #1A1A1A 100%);
+            color: #F5F5F0;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #8B1A1A;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #C9A227 0%, #8B7355 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        h2 {
+            font-size: 1.5rem;
+            color: #C9A227;
+            margin: 30px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #333;
+        }
+        h3 {
+            color: #C41E1E;
+            margin: 25px 0 10px;
+        }
+        p {
+            margin-bottom: 15px;
+            color: #B8B8B0;
+        }
+        .code-block {
+            background: #1A1A1A;
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 15px 0;
+            overflow-x: auto;
+        }
+        .code-block code {
+            color: #C9A227;
+            font-family: 'Consolas', 'Monaco', monospace;
+            font-size: 0.9rem;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background: #8B1A1A;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            margin: 10px 5px;
+            transition: all 0.3s ease;
+        }
+        .btn:hover {
+            background: #C41E1E;
+            transform: translateY(-2px);
+        }
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid #C9A227;
+            color: #C9A227;
+        }
+        .btn-secondary:hover {
+            background: rgba(201, 162, 39, 0.1);
+        }
+        ul, ol {
+            margin: 15px 0 15px 30px;
+            color: #B8B8B0;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .highlight {
+            background: rgba(201, 162, 39, 0.1);
+            padding: 2px 6px;
+            border-radius: 4px;
+            color: #C9A227;
+        }
+        .warning {
+            background: rgba(139, 26, 26, 0.2);
+            border-left: 4px solid #8B1A1A;
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .success {
+            background: rgba(39, 139, 26, 0.2);
+            border-left: 4px solid #278B1A;
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid #333;
+            color: #666;
+        }
+        .file-list {
+            background: #1A1A1A;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+        .file-list li {
+            font-family: monospace;
+            color: #C9A227;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Julio Buitrago Urroz</h1>
+            <p>Sitio Web Conmemorativo - Instrucciones de Instalación</p>
+        </header>
+
+        <div class="success">
+            <strong>✓ Sitio Web Desplegado</strong><br>
+            El sitio está disponible en: <a href="https://lwallia2snbf6.ok.kimi.link" style="color: #C9A227;">https://lwallia2snbf6.ok.kimi.link</a>
+        </div>
+
+        <h2>📦 Contenido del Paquete</h2>
+        <div class="file-list">
+            <ul>
+                <li>index.html - Página principal (compilada)</li>
+                <li>assets/ - CSS y JavaScript compilados</li>
+                <li>*.jpg - Imágenes e infografías</li>
+                <li>julio-buitrago-codigo-fuente.tar.gz - Código fuente completo</li>
+                <li>instrucciones.html - Este archivo</li>
+            </ul>
+        </div>
+
+        <h2>🚀 Opciones para Hostear el Sitio</h2>
+
+        <h3>Opción 1: Netlify (Recomendado - Más fácil)</h3>
+        <ol>
+            <li>Crea una cuenta gratuita en <a href="https://www.netlify.com/" style="color: #C9A227;">Netlify</a></li>
+            <li>Ve a <a href="https://app.netlify.com/drop" style="color: #C9A227;">https://app.netlify.com/drop</a></li>
+            <li>Arrastra la carpeta <span class="highlight">dist</span> completa</li>
+            <li>¡Listo! Tu sitio estará en línea en segundos</li>
+        </ol>
+
+        <h3>Opción 2: Vercel</h3>
+        <div class="code-block">
+            <code>
+# Instalar Vercel CLI<br>
+npm i -g vercel<br><br>
+# Navegar a la carpeta dist<br>
+cd dist<br><br>
+# Desplegar<br>
+vercel --prod
+            </code>
+        </div>
+
+        <h3>Opción 3: GitHub Pages</h3>
+        <ol>
+            <li>Crea un repositorio en GitHub</li>
+            <li>Sube el contenido de la carpeta <span class="highlight">dist</span></li>
+            <li>Ve a Settings → Pages</li>
+            <li>Selecciona la rama principal como fuente</li>
+            <li>Tu sitio estará en: <span class="highlight">https://tuusuario.github.io/tu-repo</span></li>
+        </ol>
+
+        <h3>Opción 4: Servidor Propio (Apache/Nginx)</h3>
+        <div class="code-block">
+            <code>
+# Subir todo el contenido de la carpeta dist<br>
+# a la carpeta public_html o www de tu servidor<br><br>
+scp -r dist/* usuario@tuservidor.com:/var/www/html/
+            </code>
+        </div>
+
+        <h2>🛠️ Desarrollo (Código Fuente)</h2>
+        <p>Para modificar el sitio, necesitas el código fuente:</p>
+        
+        <div class="code-block">
+            <code>
+# Extraer el código fuente<br>
+tar -xzf julio-buitrago-codigo-fuente.tar.gz<br><br>
+# Entrar a la carpeta<br>
+cd codigo-fuente/app<br><br>
+# Instalar dependencias<br>
+npm install<br><br>
+# Iniciar servidor de desarrollo<br>
+npm run dev<br><br>
+# Compilar para producción<br>
+npm run build
+            </code>
+        </div>
+
+        <h2>📋 Requisitos para Desarrollo</h2>
+        <ul>
+            <li>Node.js 18+</li>
+            <li>npm o yarn</li>
+            <li>Navegador moderno</li>
+        </ul>
+
+        <h2>🎨 Personalización</h2>
+        <p>Para cambiar colores, editar <span class="highlight">src/index.css</span>:</p>
+        <div class="code-block">
+            <code>
+:root {<br>
+&nbsp;&nbsp;--red-revolution: 0 68% 32%;    /* Rojo principal */<br>
+&nbsp;&nbsp;--gold-hero: 45 65% 47%;        /* Dorado de acento */<br>
+&nbsp;&nbsp;--bg-primary: 0 0% 5%;          /* Fondo negro */<br>
+}
+            </code>
+        </div>
+
+        <h2>🖨️ Impresión de Infografías</h2>
+        <div class="warning">
+            <strong>Recomendaciones técnicas:</strong>
+            <ul>
+                <li>Formato: A2 (420mm x 594mm) o A1 (594mm x 841mm)</li>
+                <li>Resolución: 300 DPI</li>
+                <li>Modo de color: CMYK</li>
+                <li>Material: Papel fotográfico satinado o canvas</li>
+            </ul>
+        </div>
+
+        <h2>📁 Estructura del Proyecto</h2>
+        <div class="code-block">
+            <code>
+codigo-fuente/app/<br>
+├── src/<br>
+│   ├── App.tsx          # Componente principal<br>
+│   ├── index.css        # Estilos globales<br>
+│   ├── main.tsx         # Punto de entrada<br>
+│   └── components/      # Componentes UI<br>
+├── public/              # Imágenes y assets<br>
+├── index.html<br>
+├── package.json<br>
+├── tailwind.config.js<br>
+└── vite.config.ts
+            </code>
+        </div>
+
+        <h2>🔗 Enlaces Útiles</h2>
+        <p>
+            <a href="index.html" class="btn">Ver Sitio Web</a>
+            <a href="https://github.com" class="btn btn-secondary">GitHub</a>
+            <a href="https://www.netlify.com/" class="btn btn-secondary">Netlify</a>
+        </p>
+
+        <div class="footer">
+            <p>Sitio Conmemorativo Julio Buitrago Urroz - Padre de la Resistencia Urbana</p>
+            <p>1944 - 1969 • FSLN • Nicaragua</p>
+            <p style="margin-top: 20px; font-size: 0.9rem;">
+                Código fuente disponible para uso educativo y conmemorativo
+            </p>
+        </div>
+    </div>
+</body>
+</html>
